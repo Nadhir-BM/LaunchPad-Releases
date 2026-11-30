@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.85",
-  "name": "LaunchPad v1.2.85",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.85",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.85\n\n- 👑 **Badge PRO dans le guide** : repérez d’un coup d’œil les étapes qui présentent des fonctions de myLaunch Pro.\n- 🔎 **Gratuit ou Pro, c’est clair** : une ligne « Avec Pro » précise ce qui est réservé à Pro à chaque étape concernée.\n- 🎵 **Widgets** : le guide indique que tous les widgets sont inclus dans myLaunch Pro.\n- 🔐 **Icônes, Touch ID et favoris** : les icônes Liquid Glass, la protection Touch ID et la barre de favoris sont clairement signalées.\n- ✨ **Guide toujours lisible** : l’espace prévu pour les bulles s’adapte à ces nouvelles informations.",
+  "tag_name": "v1.2.86",
+  "name": "LaunchPad v1.2.86",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.86",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.2.86\n\n- ✨ **Guide plus fluide** : la lumière glisse sans rebond d’une étape à l’autre, puis les textes apparaissent en douceur.\n- 🔦 **Démonstrations révélées par la lumière** : le widget Musique et le dossier Touch ID se dévoilent au passage de la zone éclairée.\n- 👆 **Touch ID plus clair** : une coche verte confirme l’empreinte reconnue et les textes s’enchaînent sans se superposer.\n- 🖱️ **Boutons plus stables** : ils restent à leur place d’une étape à l’autre et réagissent discrètement au survol et au clic.\n- 🌿 **Guide plus calme** : le contour reste fixe et les indications s’animent brièvement avant de s’arrêter. « Réduire les animations » de macOS est aussi pris en compte.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.85.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.85/myLaunch-v1.2.85.zip"
+      "name": "myLaunch-v1.2.86.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.86/myLaunch-v1.2.86.zip"
     },
     {
-      "name": "myLaunch-v1.2.85.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.85/myLaunch-v1.2.85.dmg"
+      "name": "myLaunch-v1.2.86.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.86/myLaunch-v1.2.86.dmg"
     }
   ]
 }
