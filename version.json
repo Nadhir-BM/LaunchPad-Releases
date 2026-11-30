@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.83",
-  "name": "LaunchPad v1.2.83",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.83",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.83\n\n- 🔒 **Widgets réservés à Pro** : sans licence ni essai actif, chaque widget affiche un accès direct pour passer à Pro. Vos widgets restent en place et reviennent dès l’activation.\n- 🎵 **Musique à l’honneur dans le guide** : le tutoriel présente le widget Musique vertical à tous, avec ou sans licence.\n- 🔑 **Activation sans quitter le guide** : cliquez sur « J’ai déjà une clé », collez votre clé et activez myLaunch Pro sur place.\n- ✨ **Accès à Pro plus simple** : sans licence, le bouton cliqué devient « Passer à Pro → » et mène directement à la page Licence, sans fenêtre qui vous interrompt.\n- 🛠️ **Fin de licence plus fiable** : myLaunch continue de s’actualiser normalement si votre essai expire pendant son utilisation.",
+  "tag_name": "v1.2.84",
+  "name": "LaunchPad v1.2.84",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.84",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.2.84\n\n- 📁 **Un vrai dossier dans le guide** : l’étape Touch ID présente toujours un dossier, même si votre page n’en contient aucun.\n- 👆 **Touch ID en animation** : voyez le cadenas se fermer à l’activation, puis l’empreinte demandée pour retirer la protection.\n- 🔐 **Apps et dossiers protégés** : le guide explique comment verrouiller vos applications comme vos dossiers avec Touch ID, une fonction incluse dans myLaunch Pro.\n- 🖱️ **Protection facile à trouver** : le guide indique le bon geste, un clic droit sur une app ou un dossier, puis « Protéger avec Touch ID ».\n- ✨ **Guide plus lisible** : les bulles et les indications sont mieux placées pour éviter qu’elles se chevauchent.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.83.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.83/myLaunch-v1.2.83.zip"
+      "name": "myLaunch-v1.2.84.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.84/myLaunch-v1.2.84.zip"
     },
     {
-      "name": "myLaunch-v1.2.83.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.83/myLaunch-v1.2.83.dmg"
+      "name": "myLaunch-v1.2.84.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.84/myLaunch-v1.2.84.dmg"
     }
   ]
 }
