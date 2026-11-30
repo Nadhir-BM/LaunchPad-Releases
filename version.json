@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.90",
-  "name": "LaunchPad v1.2.90",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.90",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.90\n\n- 🌌 **Un fond assorti à myLaunch** : la comparaison des styles d’icônes adopte les teintes sombres de l’application.\n- 💧 **Le verre se voit enfin** : des rubans passent derrière les icônes. Les styles opaques les cachent, les styles en verre les laissent apparaître.\n- 🔍 **Aperçu de l’effet Liquid Glass** : un léger effet de loupe montre comment le verre peut déformer ce qui se trouve derrière lui.\n- 🎨 **À vos couleurs** : les rubans suivent la couleur d’accentuation choisie dans les Réglages.\n- ✨ **Toujours fluide et discret** : le fond reste immobile et l’animation s’arrête après deux lectures.",
+  "tag_name": "v1.2.91",
+  "name": "LaunchPad v1.2.91",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.91",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.2.91\n\n- 🚀 **Vos apps dès l’ouverture** : la première page ne reste plus vide au lancement. Plus besoin de changer de page pour afficher vos applications.\n- 📐 **Grille toujours à jour** : quand vous changez le nombre de colonnes, vos apps prennent immédiatement leur nouvelle place.\n- 🔢 **Pages mieux synchronisées** : le nombre de pages et les points de navigation suivent maintenant les changements de la grille.\n- ⚡ **Toujours aussi légère** : la correction n’ajoute aucun délai et la grille ne se redessine pas au repos.\n- 🛡️ **Lancement plus fiable** : vos apps s’affichent correctement, qu’elles soient prêtes avant ou après l’ouverture de myLaunch.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.90.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.90/myLaunch-v1.2.90.zip"
+      "name": "myLaunch-v1.2.91.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.91/myLaunch-v1.2.91.zip"
     },
     {
-      "name": "myLaunch-v1.2.90.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.90/myLaunch-v1.2.90.dmg"
+      "name": "myLaunch-v1.2.91.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.91/myLaunch-v1.2.91.dmg"
     }
   ]
 }
