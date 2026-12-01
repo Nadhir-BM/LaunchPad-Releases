@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.96",
-  "name": "LaunchPad v1.2.96",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.96",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.96\n\n- 🎵 **Boutons de musique plus petits** : lecture, précédent et suivant prennent moins de place dans tous les widgets de musique.\n- ✨ **Icônes plus fines** : leur dessin est plus simple, et le bouton de lecture ressort légèrement dans la plupart des styles.\n- 🖼️ **Bas de pochette plus net** : avec Full Cover + Pilule, un flou progressif garde le titre et les boutons lisibles.\n- 👆 **Toujours faciles à cliquer** : la zone de clic est plus grande que l’icône.\n- 💫 **Réponse au clic** : les boutons s’enfoncent légèrement quand vous appuyez dessus.",
+  "tag_name": "v1.2.97",
+  "name": "LaunchPad v1.2.97",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.97",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.2.97\n\n- 🎵 **Nouveau widget de musique « Affiche »** : la pochette s’affiche jusqu’aux bords, dans les quatre tailles.\n- ✨ **Titre et boutons discrets** : ils sont plus petits et placés à côté ou en dessous de la pochette, jamais dessus.\n- 🎨 **Couleurs assorties** : le fond reprend la couleur moyenne de la pochette, en version claire ou sombre.\n- 🧩 **Un style de plus** : Affiche apparaît en premier, et les six autres styles de musique restent disponibles.\n- 🔄 **Couleur actualisée** : Liquid Glass Adaptatif prend la couleur de la pochette dès que vous choisissez ce style.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.96.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.96/myLaunch-v1.2.96.zip"
+      "name": "myLaunch-v1.2.97.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.97/myLaunch-v1.2.97.zip"
     },
     {
-      "name": "myLaunch-v1.2.96.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.96/myLaunch-v1.2.96.dmg"
+      "name": "myLaunch-v1.2.97.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.97/myLaunch-v1.2.97.dmg"
     }
   ]
 }
