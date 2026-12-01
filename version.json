@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.97",
-  "name": "LaunchPad v1.2.97",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.97",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.97\n\n- 🎵 **Nouveau widget de musique « Affiche »** : la pochette s’affiche jusqu’aux bords, dans les quatre tailles.\n- ✨ **Titre et boutons discrets** : ils sont plus petits et placés à côté ou en dessous de la pochette, jamais dessus.\n- 🎨 **Couleurs assorties** : le fond reprend la couleur moyenne de la pochette, en version claire ou sombre.\n- 🧩 **Un style de plus** : Affiche apparaît en premier, et les six autres styles de musique restent disponibles.\n- 🔄 **Couleur actualisée** : Liquid Glass Adaptatif prend la couleur de la pochette dès que vous choisissez ce style.",
+  "tag_name": "v1.2.98",
+  "name": "LaunchPad v1.2.98",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.98",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.2.98\n\n- 🎨 **Votre style d'icônes est respecté** : les icônes du thème macOS ne remplacent plus votre style pendant le chargement de la grille.\n- 🔄 **Aucun chargement oublié** : quand plusieurs chargements se suivent de près, toutes les icônes demandées finissent par s'afficher.\n- 🧠 **Icônes plus stables** : quand le Mac manque de mémoire, les icônes déjà affichées gardent le bon style.\n- ⚡ **Chargement plus fluide** : le rechargement des icônes bloque moins longtemps l'affichage de la grille.\n- 👑 **Style Pro bien rétabli** : quand l'essai Pro est retrouvé après le démarrage, les icônes reprennent automatiquement le style choisi.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.97.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.97/myLaunch-v1.2.97.zip"
+      "name": "myLaunch-v1.2.98.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.98/myLaunch-v1.2.98.zip"
     },
     {
-      "name": "myLaunch-v1.2.97.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.97/myLaunch-v1.2.97.dmg"
+      "name": "myLaunch-v1.2.98.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.98/myLaunch-v1.2.98.dmg"
     }
   ]
 }
