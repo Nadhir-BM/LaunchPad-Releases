@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.99",
-  "name": "LaunchPad v1.2.99",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.99",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.99\n\n- 👤 **Contacts de nouveau visible** : son icône n'est plus vide dans les styles en verre, Sombre et Clair.\n- 🎯 **Médaillon bien centré** : le symbole de Contacts est placé au milieu de sa tuile dans ces styles.\n- 🛡️ **Moins de tuiles vides** : si le détourage efface tout le dessin, un second essai est lancé, puis l'icône entière est conservée si besoin.\n- 🔄 **Correction automatique** : les icônes enregistrées sont recalculées une seule fois après la mise à jour, sans rien à faire.\n- 🧹 **Moins d'espace utilisé** : les anciennes images d'icônes devenues inutiles sont supprimées automatiquement.",
+  "tag_name": "v1.2.100",
+  "name": "LaunchPad v1.2.100",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.100",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.2.100\n\n- 🖼️ **Les icônes s'affichent de nouveau** : les tuiles ne restent plus vides dans la grille et l'App Library.\n- 🎨 **La vraie cause corrigée** : les icônes chargées ne sont plus effacées aussitôt. C'est aussi ce qui pouvait faire apparaître les icônes de macOS à la place de votre style.\n- 🧠 **Une mémoire dédiée aux icônes** : LaunchPad choisit lui-même les images à garder, en commençant par les dernières utilisées.\n- 💻 **Plus fiable sur un Mac chargé** : lors d'une simple alerte mémoire, les icônes récemment utilisées restent prêtes à s'afficher.\n- ✨ **Même apparence, même fluidité** : vos styles et votre disposition ne changent pas.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.99.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.99/myLaunch-v1.2.99.zip"
+      "name": "myLaunch-v1.2.100.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.100/myLaunch-v1.2.100.zip"
     },
     {
-      "name": "myLaunch-v1.2.99.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.99/myLaunch-v1.2.99.dmg"
+      "name": "myLaunch-v1.2.100.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.100/myLaunch-v1.2.100.dmg"
     }
   ]
 }
