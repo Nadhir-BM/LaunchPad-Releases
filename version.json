@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.100",
-  "name": "LaunchPad v1.2.100",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.100",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.100\n\n- 🖼️ **Les icônes s'affichent de nouveau** : les tuiles ne restent plus vides dans la grille et l'App Library.\n- 🎨 **La vraie cause corrigée** : les icônes chargées ne sont plus effacées aussitôt. C'est aussi ce qui pouvait faire apparaître les icônes de macOS à la place de votre style.\n- 🧠 **Une mémoire dédiée aux icônes** : LaunchPad choisit lui-même les images à garder, en commençant par les dernières utilisées.\n- 💻 **Plus fiable sur un Mac chargé** : lors d'une simple alerte mémoire, les icônes récemment utilisées restent prêtes à s'afficher.\n- ✨ **Même apparence, même fluidité** : vos styles et votre disposition ne changent pas.",
+  "tag_name": "v1.2.101",
+  "name": "LaunchPad v1.2.101",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.101",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.2.101\n\n- 🖐️ **Un geste unique à 3 doigts** : myLaunch s'ouvre et se ferme uniquement avec 3 doigts, sans réglage à choisir.\n- 🤏 **Ouvrir et fermer bien distincts** : pincer ouvre myLaunch, écarter les doigts le ferme, jamais l'inverse.\n- 🧭 **Plus de conflit avec les gestes de macOS** : Mission Control, le changement de bureau et le glisser à 3 doigts ne déclenchent plus myLaunch par erreur.\n- 🎯 **Une détection plus précise** : une rotation des doigts, un 4e doigt ou une simple pose de la main sont ignorés.\n- ⚙️ **Des réglages simplifiés** : le geste se résume à un interrupteur, et le tutoriel montre le pincement à 3 doigts.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.100.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.100/myLaunch-v1.2.100.zip"
+      "name": "myLaunch-v1.2.101.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.101/myLaunch-v1.2.101.zip"
     },
     {
-      "name": "myLaunch-v1.2.100.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.100/myLaunch-v1.2.100.dmg"
+      "name": "myLaunch-v1.2.101.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.101/myLaunch-v1.2.101.dmg"
     }
   ]
 }
