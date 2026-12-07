@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.2.101",
-  "name": "LaunchPad v1.2.101",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.2.101",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.2.101\n\n- 🖐️ **Un geste unique à 3 doigts** : myLaunch s'ouvre et se ferme uniquement avec 3 doigts, sans réglage à choisir.\n- 🤏 **Ouvrir et fermer bien distincts** : pincer ouvre myLaunch, écarter les doigts le ferme, jamais l'inverse.\n- 🧭 **Plus de conflit avec les gestes de macOS** : Mission Control, le changement de bureau et le glisser à 3 doigts ne déclenchent plus myLaunch par erreur.\n- 🎯 **Une détection plus précise** : une rotation des doigts, un 4e doigt ou une simple pose de la main sont ignorés.\n- ⚙️ **Des réglages simplifiés** : le geste se résume à un interrupteur, et le tutoriel montre le pincement à 3 doigts.",
+  "tag_name": "v1.0.1",
+  "name": "LaunchPad v1.0.1",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.0.1",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.0.1\n\n- 🖐️ **Un geste unique à 3 doigts** : myLaunch s'ouvre et se ferme uniquement avec 3 doigts, sans réglage à choisir.\n- 🤏 **Ouvrir et fermer bien distincts** : pincer ouvre myLaunch, écarter les doigts le ferme, jamais l'inverse.\n- 🧭 **Plus de conflit avec les gestes de macOS** : Mission Control, le changement de bureau et le glisser à 3 doigts ne déclenchent plus myLaunch par erreur.\n- 🔐 **Activation de licence sécurisée** : Validation de licence renforcée sans exposition des clés dans l'interface.\n- ✨ **Interface épurée** : Suppression du mode administrateur pour une expérience utilisateur finale fluide et soignée.",
   "assets": [
     {
-      "name": "myLaunch-v1.2.101.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.101/myLaunch-v1.2.101.zip"
+      "name": "myLaunch-v1.0.1.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.1/myLaunch-v1.0.1.zip"
     },
     {
-      "name": "myLaunch-v1.2.101.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.2.101/myLaunch-v1.2.101.dmg"
+      "name": "myLaunch-v1.0.1.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.1/myLaunch-v1.0.1.dmg"
     }
   ]
 }
