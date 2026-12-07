@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.0.1",
-  "name": "LaunchPad v1.0.1",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.0.1",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.0.1\n\n- 🖐️ **Un geste unique à 3 doigts** : myLaunch s'ouvre et se ferme uniquement avec 3 doigts, sans réglage à choisir.\n- 🤏 **Ouvrir et fermer bien distincts** : pincer ouvre myLaunch, écarter les doigts le ferme, jamais l'inverse.\n- 🧭 **Plus de conflit avec les gestes de macOS** : Mission Control, le changement de bureau et le glisser à 3 doigts ne déclenchent plus myLaunch par erreur.\n- 🔐 **Activation de licence sécurisée** : Validation de licence renforcée sans exposition des clés dans l'interface.\n- ✨ **Interface épurée** : Suppression du mode administrateur pour une expérience utilisateur finale fluide et soignée.",
+  "tag_name": "v1.0.2",
+  "name": "LaunchPad v1.0.2",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.0.2",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.0.2\n\n- 🎛️ **Bouton de désactivation simplifié** : Le bouton de gestion de licence affiche désormais simplement « Désactiver » pour une interface plus claire et épurée.\n- 🔐 **Activation de licence sécurisée** : Validation de licence renforcée sans exposition des clés dans l'interface.\n- ✨ **Interface soignée** : Expérience utilisateur finale sans menus de test ni mentions superflues.",
   "assets": [
     {
-      "name": "myLaunch-v1.0.1.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.1/myLaunch-v1.0.1.zip"
+      "name": "myLaunch-v1.0.2.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.2/myLaunch-v1.0.2.zip"
     },
     {
-      "name": "myLaunch-v1.0.1.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.1/myLaunch-v1.0.1.dmg"
+      "name": "myLaunch-v1.0.2.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.2/myLaunch-v1.0.2.dmg"
     }
   ]
 }
