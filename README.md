@@ -12,7 +12,7 @@
 [![Version](https://img.shields.io/badge/Version-v1.0.1-7B61FF?style=for-the-badge)](https://github.com/Nadhir-BM/LaunchPad-Releases/releases/latest)
 [![Langues](https://img.shields.io/badge/Langues-FR_%7C_EN_%7C_DE_%7C_ES_%7C_IT_%7C_PT-0A84FF?style=for-the-badge)](#-internationalisation--mises-à-jour)
 
-[📥 Télécharger v1.0.1](https://github.com/Nadhir-BM/LaunchPad-Releases/releases/latest) • [✨ Fonctionnalités](#-fonctionnalités-principales) • [📸 Aperçu](#-aperçu-de-linterface) • [🛠️ Compilation](#️-compilation-depuis-les-sources)
+[📥 Télécharger v1.0.1](https://github.com/Nadhir-BM/LaunchPad-Releases/releases/latest) • [✨ Fonctionnalités](#-fonctionnalités-principales) • [📸 Aperçu](#-aperçu-de-linterface)
 
 </div>
 
@@ -108,24 +108,6 @@ Téléchargez la dernière version **v1.0.1** depuis la page **[Releases](https:
 | :--- | :--- |
 | **`myLaunch-v1.0.1.dmg`** *(recommandé)* | Ouvrez l'image disque et glissez **myLaunch** dans votre dossier **Applications**. |
 | **`myLaunch-v1.0.1.zip`** | Archive autonome prête à décompresser directement dans **Applications**. |
-
----
-
-## 🛠️ Compilation depuis les sources
-
-> [!NOTE]
-> Le code source complet est hébergé sur le dépôt privé `Nadhir-BM/LaunchPad`.
-
-```bash
-# 1. Cloner le dépôt privé
-git clone https://github.com/Nadhir-BM/LaunchPad.git
-cd LaunchPad
-
-# 2. Ouvrir le projet dans Xcode
-open myLaunch.xcodeproj
-```
-
-Compilez ensuite avec `Cmd + B` ou lancez directement avec `Cmd + R`.
 
 ---
 
