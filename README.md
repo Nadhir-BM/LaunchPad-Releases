@@ -24,7 +24,7 @@
 
 <img src="docs/screenshots/mylaunch-grid.png" alt="Grille principale myLaunch avec effet Liquid Glass" width="100%" />
 
-*Grille principale avec dossiers intelligents, barre de recherche instantanée et rendu Liquid Glass.*
+*Grille principale avec widget Platine Vinyle en direct, barre de recherche instantanée et rendu Liquid Glass.*
 
 <br />
 
