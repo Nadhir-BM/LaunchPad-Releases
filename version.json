@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.0.2",
-  "name": "LaunchPad v1.0.2",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.0.2",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.0.2\n\n- 📝 **Vos notes Rebord dans myLaunch** : trois nouveaux widgets vous attendent dans la galerie, rubrique Rebord.\n- ✅ **Cochez sans quitter myLaunch** : une tâche cochée ou ajoutée dans un widget l'est aussitôt dans Rebord, et inversement.\n- 📋 **Toutes vos tâches au même endroit** : le widget Tâches réunit ce qu'il reste à faire dans toutes vos notes, échéances en premier.\n- 🗂️ **Vos notes à portée de clic** : touchez une note pour l'ouvrir sur le bord de l'écran, ou créez-en une nouvelle.\n- 🔒 **Des notes qui restent privées** : la copie lue par les widgets est chiffrée et ne quitte jamais votre Mac.",
+  "tag_name": "v1.0.3",
+  "name": "LaunchPad v1.0.3",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.0.3",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.0.3\n\n- 🎨 **Six designs pour vos notes** : Teinté, Post-it, Cahier, Encre, Givré ou Progression, à choisir dans la galerie ou d'un clic droit.\n- 📝 **Changez de note en un clic** : touchez le titre du widget et choisissez la note Rebord à afficher.\n- 🔗 **Rebord relié en un bouton** : « Relier Rebord » affiche vos notes sans passer par les réglages, dès le guide de bienvenue.\n- 🪟 **Des réglages repensés** : un style sobre inspiré de Rebord, avec des icônes claires. Chaque option reste à sa place.\n- ⚡ **Des widgets plus légers** : rien n'est relu quand myLaunch est masqué, et les aperçus de la galerie s'affichent correctement.",
   "assets": [
     {
-      "name": "myLaunch-v1.0.2.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.2/myLaunch-v1.0.2.zip"
+      "name": "myLaunch-v1.0.3.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.3/myLaunch-v1.0.3.zip"
     },
     {
-      "name": "myLaunch-v1.0.2.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.2/myLaunch-v1.0.2.dmg"
+      "name": "myLaunch-v1.0.3.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.3/myLaunch-v1.0.3.dmg"
     }
   ]
 }
