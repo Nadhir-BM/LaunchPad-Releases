@@ -1,16 +1,16 @@
 {
-  "tag_name": "v1.0.3",
-  "name": "LaunchPad v1.0.3 (build 2)",
-  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.0.3",
-  "body": "### 🚀 Nouveautés de LaunchPad v1.0.3 (build 2)\n\n- 🪟 **Un seul style pour tous les menus** : la galerie de widgets et toutes les fenêtres prennent le look sobre des réglages.\n- 🎨 **Galerie plus nette** : fond uni, icônes fines et boutons dans votre couleur, pour mieux voir les widgets.\n- 📁 **Dossiers mieux intégrés** : la personnalisation et le choix des apps suivent enfin votre thème et votre couleur.\n- 🌤️ **Choix de la ville lisible partout** : la fenêtre météo s'affiche correctement avec le thème Clair.\n- ✨ **Fenêtres plus légères** : moins de flous et d'effets lumineux à dessiner à chaque ouverture.\n\n### 🚀 Nouveautés de LaunchPad v1.0.3\n\n- 🎨 **Six designs pour vos notes** : Teinté, Post-it, Cahier, Encre, Givré ou Progression, à choisir dans la galerie ou d'un clic droit.\n- 📝 **Changez de note en un clic** : touchez le titre du widget et choisissez la note Rebord à afficher.\n- 🔗 **Rebord relié en un bouton** : « Relier Rebord » affiche vos notes sans passer par les réglages, dès le guide de bienvenue.\n- 🪟 **Des réglages repensés** : un style sobre inspiré de Rebord, avec des icônes claires. Chaque option reste à sa place.\n- ⚡ **Des widgets plus légers** : rien n'est relu quand myLaunch est masqué, et les aperçus de la galerie s'affichent correctement.",
+  "tag_name": "v1.0.4",
+  "name": "LaunchPad v1.0.4",
+  "html_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/tag/v1.0.4",
+  "body": "### 🚀 Nouveautés de LaunchPad v1.0.4\n\n- ✨ **Une nouvelle fenêtre de mise à jour** : une carte centrée sur un fond flou vous guide, du téléchargement au redémarrage.\n- 🔎 **Les builds sont enfin détectées** : une nouvelle build de la même version vous est proposée, comme une version classique.\n- 🕒 **Mises à jour repérées plus tôt** : myLaunch vérifie aussi quand vous l'ouvrez et quand vous allez dans « À propos ».\n- 📝 **Seulement ce qui est nouveau pour vous** : les notes affichent les versions que vous n'avez pas encore.\n- 🛡️ **Téléchargement protégé** : une recherche automatique n'interrompt plus une mise à jour en cours.\n\n### 🚀 Nouveautés de LaunchPad v1.0.3 (build 2)\n\n- 🪟 **Un seul style pour tous les menus** : la galerie de widgets et toutes les fenêtres prennent le look sobre des réglages.\n- 🎨 **Galerie plus nette** : fond uni, icônes fines et boutons dans votre couleur, pour mieux voir les widgets.\n- 📁 **Dossiers mieux intégrés** : la personnalisation et le choix des apps suivent enfin votre thème et votre couleur.\n- 🌤️ **Choix de la ville lisible partout** : la fenêtre météo s'affiche correctement avec le thème Clair.\n- ✨ **Fenêtres plus légères** : moins de flous et d'effets lumineux à dessiner à chaque ouverture.",
   "assets": [
     {
-      "name": "myLaunch-v1.0.3-build2.zip",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.3/myLaunch-v1.0.3-build2.zip"
+      "name": "myLaunch-v1.0.4.zip",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.4/myLaunch-v1.0.4.zip"
     },
     {
-      "name": "myLaunch-v1.0.3-build2.dmg",
-      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.3/myLaunch-v1.0.3-build2.dmg"
+      "name": "myLaunch-v1.0.4.dmg",
+      "browser_download_url": "https://github.com/Nadhir-BM/LaunchPad-Releases/releases/download/v1.0.4/myLaunch-v1.0.4.dmg"
     }
   ]
 }
